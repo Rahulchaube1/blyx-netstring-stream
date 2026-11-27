@@ -1,0 +1,11 @@
+use vendor::netstring_stream::netstring_stream;
+
+fn main() {
+    let head = netstring_step(netstring_start(), 49.0, 64.0);
+    let body = netstring_step(head, 58.0, 64.0);
+    let payload = netstring_step(body, 65.0, 64.0);
+    println!(at(payload, 2));
+    let done = netstring_step(payload, 44.0, 64.0);
+    println!(at(done, 2));
+    println!(netstring_complete(done));
+}

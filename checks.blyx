@@ -1,0 +1,137 @@
+use vendor::netstring_stream::netstring_stream;
+fn main() {
+    let mut s0 = netstring_start();
+    let mut count0 = 0;
+    s0 = netstring_step(s0, 48.0, 0.0);
+    if at(s0, 2) == 2.0 { count0 = count0 + 1; }
+    s0 = netstring_step(s0, 58.0, 0.0);
+    if at(s0, 2) == 2.0 { count0 = count0 + 1; }
+    s0 = netstring_step(s0, 44.0, 0.0);
+    if at(s0, 2) == 2.0 { count0 = count0 + 1; }
+    println!(netstring_complete(s0));
+    println!(count0);
+    let mut s1 = netstring_start();
+    let mut count1 = 0;
+    s1 = netstring_step(s1, 51.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 58.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 97.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 44.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 98.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 44.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 48.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 58.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    s1 = netstring_step(s1, 44.0, 3.0);
+    if at(s1, 2) == 2.0 { count1 = count1 + 1; }
+    println!(netstring_complete(s1));
+    println!(count1);
+    let mut s2 = netstring_start();
+    let mut count2 = 0;
+    s2 = netstring_step(s2, 51.0, 3.0);
+    if at(s2, 2) == 2.0 { count2 = count2 + 1; }
+    s2 = netstring_step(s2, 58.0, 3.0);
+    if at(s2, 2) == 2.0 { count2 = count2 + 1; }
+    s2 = netstring_step(s2, 97.0, 3.0);
+    if at(s2, 2) == 2.0 { count2 = count2 + 1; }
+    s2 = netstring_step(s2, 44.0, 3.0);
+    if at(s2, 2) == 2.0 { count2 = count2 + 1; }
+    s2 = netstring_step(s2, 98.0, 3.0);
+    if at(s2, 2) == 2.0 { count2 = count2 + 1; }
+    println!(netstring_complete(s2));
+    println!(count2);
+    let mut s3 = netstring_start();
+    let mut count3 = 0;
+    s3 = netstring_step(s3, 51.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    s3 = netstring_step(s3, 58.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    s3 = netstring_step(s3, 97.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    s3 = netstring_step(s3, 98.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    s3 = netstring_step(s3, 99.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    s3 = netstring_step(s3, 59.0, 3.0);
+    if at(s3, 2) == 2.0 { count3 = count3 + 1; }
+    println!(netstring_complete(s3));
+    println!(count3);
+    let mut s4 = netstring_start();
+    let mut count4 = 0;
+    s4 = netstring_step(s4, 48.0, 8.0);
+    if at(s4, 2) == 2.0 { count4 = count4 + 1; }
+    s4 = netstring_step(s4, 48.0, 8.0);
+    if at(s4, 2) == 2.0 { count4 = count4 + 1; }
+    s4 = netstring_step(s4, 58.0, 8.0);
+    if at(s4, 2) == 2.0 { count4 = count4 + 1; }
+    s4 = netstring_step(s4, 44.0, 8.0);
+    if at(s4, 2) == 2.0 { count4 = count4 + 1; }
+    println!(netstring_complete(s4));
+    println!(count4);
+    let mut s5 = netstring_start();
+    let mut count5 = 0;
+    s5 = netstring_step(s5, 52.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 58.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 97.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 98.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 99.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 100.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    s5 = netstring_step(s5, 44.0, 3.0);
+    if at(s5, 2) == 2.0 { count5 = count5 + 1; }
+    println!(netstring_complete(s5));
+    println!(count5);
+    let mut s6 = netstring_start();
+    let mut count6 = 0;
+    s6 = netstring_step(s6, 58.0, 2.0);
+    if at(s6, 2) == 2.0 { count6 = count6 + 1; }
+    s6 = netstring_step(s6, 44.0, 2.0);
+    if at(s6, 2) == 2.0 { count6 = count6 + 1; }
+    println!(netstring_complete(s6));
+    println!(count6);
+    let mut s7 = netstring_start();
+    let mut count7 = 0;
+    s7 = netstring_step(s7, 49.0, 1.0);
+    if at(s7, 2) == 2.0 { count7 = count7 + 1; }
+    s7 = netstring_step(s7, 58.0, 1.0);
+    if at(s7, 2) == 2.0 { count7 = count7 + 1; }
+    s7 = netstring_step(s7, 255.0, 1.0);
+    if at(s7, 2) == 2.0 { count7 = count7 + 1; }
+    s7 = netstring_step(s7, 44.0, 1.0);
+    if at(s7, 2) == 2.0 { count7 = count7 + 1; }
+    println!(netstring_complete(s7));
+    println!(count7);
+    let mut s8 = netstring_start();
+    let mut count8 = 0;
+    s8 = netstring_step(s8, 50.0, 4.0);
+    if at(s8, 2) == 2.0 { count8 = count8 + 1; }
+    s8 = netstring_step(s8, 58.0, 4.0);
+    if at(s8, 2) == 2.0 { count8 = count8 + 1; }
+    s8 = netstring_step(s8, 97.0, 4.0);
+    if at(s8, 2) == 2.0 { count8 = count8 + 1; }
+    println!(netstring_complete(s8));
+    println!(count8);
+    let mut s9 = netstring_start();
+    let mut count9 = 0;
+    s9 = netstring_step(s9, 48.0, 4.0);
+    if at(s9, 2) == 2.0 { count9 = count9 + 1; }
+    s9 = netstring_step(s9, 58.0, 4.0);
+    if at(s9, 2) == 2.0 { count9 = count9 + 1; }
+    s9 = netstring_step(s9, 44.0, 4.0);
+    if at(s9, 2) == 2.0 { count9 = count9 + 1; }
+    s9 = netstring_step(s9, 120.0, 4.0);
+    if at(s9, 2) == 2.0 { count9 = count9 + 1; }
+    println!(netstring_complete(s9));
+    println!(count9);
+}
